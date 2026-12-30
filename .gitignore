@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+ffmpeg.exe
+yt-dlp.exe
+
+# Portable runtime user data
+yuksel_cinar_config.json
+yuksel_cinar_history.json
+yuksel_cinar_archive.json
+yuksel_cinar_favorites.json
+*.log
+
+# Temp / test directories
+_test_*/
+Indirilenler/
+.yc_write_test
