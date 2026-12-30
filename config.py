@@ -1,4 +1,4 @@
-"""Portable configuration, archive, and download history manager for Yüksel Çınar."""
+"""Portable configuration, archive, and download history manager for ExDownloader."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-APP_NAME = "Yüksel Çınar"
+APP_NAME = "ExDownloader"
 APP_VERSION = "4.1.0"
 
 FILENAME_TEMPLATES: dict[str, str] = {
@@ -96,10 +96,10 @@ DEFAULT_CONFIG: dict[str, Any] = {
 class ConfigManager:
     def __init__(self) -> None:
         self.app_dir = get_app_dir()
-        self.config_path = self.app_dir / "yuksel_cinar_config.json"
-        self.history_path = self.app_dir / "yuksel_cinar_history.json"
-        self.archive_path = self.app_dir / "yuksel_cinar_archive.json"
-        self.favorites_path = self.app_dir / "yuksel_cinar_favorites.json"
+        self.config_path = self.app_dir / "exdownloader_config.json"
+        self.history_path = self.app_dir / "exdownloader_history.json"
+        self.archive_path = self.app_dir / "exdownloader_archive.json"
+        self.favorites_path = self.app_dir / "exdownloader_favorites.json"
         self.config: dict[str, Any] = dict(DEFAULT_CONFIG)
         self.history: list[dict[str, Any]] = []
         self.archive: set[str] = set()

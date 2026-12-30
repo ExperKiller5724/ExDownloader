@@ -31,5 +31,5 @@ jobs:
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Yuksel-Cinar-Portable-EXE
-          path: "dist/Yüksel Çınar.exe"
+          name: ExDownloader-Portable-EXE
+          path: "dist/ExDownloader.exe"

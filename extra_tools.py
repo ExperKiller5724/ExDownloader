@@ -1,4 +1,4 @@
-"""v4.0 extra helper engines for Yüksel Çınar:
+"""v4.1 extra helper engines for ExDownloader:
 - Smart messy-text URL extractor (mixed platforms, captions, commas, spaces)
 - Lossless FFmpeg ID3/metadata editor
 - Safe batch file renamer
@@ -136,7 +136,7 @@ def convert_images_to_jpg(
 def apply_watermark_to_image(
     image_path: Path,
     output_dir: Path,
-    text: str = "Yüksel Çınar",
+    text: str = "ExDownloader",
 ) -> Path:
     """Apply a clean translucent bottom-right text watermark onto an image."""
     if not image_path.exists():
@@ -151,7 +151,7 @@ def apply_watermark_to_image(
             font = ImageFont.truetype("arial.ttf", font_size)
         except Exception:
             font = ImageFont.load_default()
-        label = text.strip() or "Yüksel Çınar"
+        label = text.strip() or "ExDownloader"
         bbox = draw.textbbox((0, 0), label, font=font)
         tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
         pad = max(12, base.width // 45)

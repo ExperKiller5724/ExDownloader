@@ -1,4 +1,4 @@
-"""Build script to compile Yüksel Çınar into a single portable Windows EXE."""
+"""Build script to compile ExDownloader into a single portable Windows EXE."""
 
 from __future__ import annotations
 
@@ -46,7 +46,7 @@ def main() -> int:
         "--onefile",
         "--windowed",
         "--name",
-        "YukselCinar",
+        "ExDownloader",
         "--collect-all",
         "customtkinter",
         "--collect-all",
@@ -85,12 +85,8 @@ def main() -> int:
     print("[BUILD] Running PyInstaller...")
     result = subprocess.run(cmd, cwd=str(ROOT))
     if result.returncode == 0:
-        built_exe = dist_dir / "YukselCinar.exe"
-        final_exe = dist_dir / "Yüksel Çınar.exe"
-        if built_exe.exists():
-            if final_exe.exists():
-                final_exe.unlink()
-            built_exe.rename(final_exe)
+        final_exe = dist_dir / "ExDownloader.exe"
+        if final_exe.exists():
             size_mb = final_exe.stat().st_size / (1024 * 1024)
             print(f"[BUILD] SUCCESS: {final_exe} ({size_mb:.1f} MB)")
     return result.returncode

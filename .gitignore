@@ -14,10 +14,11 @@ ffmpeg.exe
 yt-dlp.exe
 
 # Portable runtime user data
-yuksel_cinar_config.json
-yuksel_cinar_history.json
-yuksel_cinar_archive.json
-yuksel_cinar_favorites.json
+exdownloader_config.json
+exdownloader_history.json
+exdownloader_archive.json
+exdownloader_favorites.json
+yuksel_cinar_*.json
 *.log
 
 # Temp / test directories

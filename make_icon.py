@@ -1,4 +1,4 @@
-"""Generate a sleek multi-size ICO icon for Yüksel Çınar using Pillow."""
+"""Generate a sleek multi-size ICO icon for ExDownloader using Pillow."""
 
 from __future__ import annotations
 

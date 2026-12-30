@@ -1,4 +1,4 @@
-"""Unified media analyzer & downloader core for Yüksel Çınar.
+"""Unified media analyzer & downloader core for ExDownloader.
 
 Supports:
 - YouTube (videos, Shorts, playlists, MP3/M4A/WAV, subtitles, up to 4K via bundled ffmpeg)

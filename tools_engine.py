@@ -1,4 +1,4 @@
-"""Pro utility engines for Yüksel Çınar v3.0:
+"""Pro utility engines for ExDownloader v4.1:
 - FFmpeg converter (MP3, M4A, WAV, GIF, Compressed MP4, Target Size: 16/25/50 MB)
 - Audio loudness normalization (loudnorm)
 - Video mute, add/replace audio track, concat two videos, burn-in subtitles (hardsub)
@@ -315,7 +315,7 @@ def burn_subtitles(
     return _run_ffmpeg(cmd, out_path, _log, _prog, cancel_event)
 
 
-def create_zip_bundle(files: list[str], out_dir: Path, prefix: str = "YukselCinar_Paket") -> Optional[Path]:
+def create_zip_bundle(files: list[str], out_dir: Path, prefix: str = "ExDownloader_Paket") -> Optional[Path]:
     from datetime import datetime
 
     existing = [Path(f) for f in files if Path(f).exists()]
@@ -335,7 +335,7 @@ def create_zip_bundle(files: list[str], out_dir: Path, prefix: str = "YukselCina
     return zip_path
 
 
-def create_desktop_shortcut(target_exe: Path, shortcut_name: str = "Yüksel Çınar") -> Path:
+def create_desktop_shortcut(target_exe: Path, shortcut_name: str = "ExDownloader") -> Path:
     """Create a Windows desktop .lnk shortcut pointing to target_exe."""
     desktop = Path(os.path.join(os.path.expanduser("~"), "Desktop"))
     lnk_path = desktop / f"{shortcut_name}.lnk"

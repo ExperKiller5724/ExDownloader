@@ -1,4 +1,4 @@
-"""Yüksel Çınar v3.0 - All-in-One Portable Media Downloader, Converter & Studio."""
+"""ExDownloader v4.1 - All-in-One Portable Media Downloader, Converter & Studio."""
 
 from __future__ import annotations
 
@@ -195,7 +195,7 @@ def reveal_in_explorer(path_str: str) -> None:
         os.startfile(str(p.parent))
 
 
-class YukselCinarApp(_BaseApp):
+class ExDownloaderApp(_BaseApp):
     def __init__(self) -> None:
         super().__init__()
         self.cfg = ConfigManager()
@@ -1014,7 +1014,7 @@ class YukselCinarApp(_BaseApp):
             messagebox.showerror(APP_NAME, str(exc))
 
     def _export_log(self) -> None:
-        f = filedialog.asksaveasfilename(defaultextension=".txt", initialfile="yuksel_cinar_log.txt", filetypes=[("Metin Dosyası", "*.txt")])
+        f = filedialog.asksaveasfilename(defaultextension=".txt", initialfile="exdownloader_log.txt", filetypes=[("Metin Dosyası", "*.txt")])
         if not f:
             return
         Path(f).write_text(self.log_box.get("1.0", "end"), encoding="utf-8")
@@ -1688,7 +1688,7 @@ class YukselCinarApp(_BaseApp):
             return
         f = filedialog.asksaveasfilename(
             defaultextension=".csv",
-            initialfile="yuksel_cinar_gecmis.csv",
+            initialfile="exdownloader_gecmis.csv",
             filetypes=[("CSV (Excel)", "*.csv")],
         )
         if not f:
@@ -1705,7 +1705,7 @@ class YukselCinarApp(_BaseApp):
 def _run_cli(argv: list[str]) -> int:
     import argparse
 
-    parser = argparse.ArgumentParser(prog=APP_NAME, description="Yüksel Çınar CLI Medya İndirici")
+    parser = argparse.ArgumentParser(prog=APP_NAME, description="ExDownloader CLI Medya İndirici")
     parser.add_argument("--cli", action="store_true", help="Komut satırı modunda çalıştır")
     parser.add_argument("urls", nargs="*", help="İndirilecek bağlantılar veya karışık metin")
     parser.add_argument("--mode", choices=["auto", "video", "audio", "photo"], default="auto")
@@ -1745,7 +1745,7 @@ def _run_cli(argv: list[str]) -> int:
 def main() -> None:
     if "--cli" in sys.argv:
         raise SystemExit(_run_cli(sys.argv[1:]))
-    app = YukselCinarApp()
+    app = ExDownloaderApp()
     app.mainloop()
 
 
