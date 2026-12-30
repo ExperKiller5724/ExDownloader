@@ -42,7 +42,7 @@ Instagram (fotoğraf, çoklu galeri/carousel, Reels, HD PP, hikaye), TikTok (fil
 ## Kurulum & Kaynak Koddan Çalıştırma
 
 ```bash
-git clone https://github.com/KULLANICI_ADIN/ExDownloader.git
+git clone https://github.com/ExperKiller5724/ExDownloader.git
 cd ExDownloader
 pip install -r requirements.txt
 python app.py
