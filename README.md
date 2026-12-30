@@ -1,5 +1,7 @@
 # ⚡ ExDownloader — Portable Medya İndirici & FFmpeg Stüdyosu
 
+**🇹🇷 Türkçe** | [🇬🇧 English](README.en.md)
+
 ![Version](https://img.shields.io/badge/version-4.1.0-3b82f6)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078d4)
 ![Python](https://img.shields.io/badge/python-3.12-3776ab)
