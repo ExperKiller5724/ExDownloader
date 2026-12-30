@@ -1,4 +1,4 @@
-# ⚡ Yüksel Çınar — Portable Medya İndirici & FFmpeg Stüdyosu
+# ⚡ ExDownloader — Portable Medya İndirici & FFmpeg Stüdyosu
 
 ![Version](https://img.shields.io/badge/version-4.1.0-3b82f6)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078d4)
@@ -7,7 +7,7 @@
 
 Instagram (fotoğraf, çoklu galeri/carousel, Reels, HD PP, hikaye), TikTok (filigransız video & fotoğraf slaytları), YouTube (4K, Shorts, oynatma listesi, MP3, altyazı, canlı yayın) ve **1000+ site** için tek EXE, %100 portable medya indirici, dönüştürücü ve düzenleme stüdyosu.
 
-> **English Summary:** *Yüksel Çınar* is an all-in-one portable Windows media downloader and FFmpeg studio built with Python, CustomTkinter, `yt-dlp`, `gallery-dl`, `instaloader`, and bundled FFmpeg. Supports single/carousel Instagram photos, watermark-free TikTok videos & slideshows, YouTube 4K/MP3/playlists, messy mixed-link batch extraction, local media conversion/editing, gallery preview, system tray, mini mode, TR/EN UI, and CLI mode.
+> **English Summary:** *ExDownloader* is an all-in-one portable Windows media downloader and FFmpeg studio built with Python, CustomTkinter, `yt-dlp`, `gallery-dl`, `instaloader`, and bundled FFmpeg. Supports single/carousel Instagram photos, watermark-free TikTok videos & slideshows, YouTube 4K/MP3/playlists, messy mixed-link batch extraction, local media conversion/editing, gallery preview, system tray, mini mode, TR/EN UI, and CLI mode.
 
 ---
 
@@ -42,8 +42,8 @@ Instagram (fotoğraf, çoklu galeri/carousel, Reels, HD PP, hikaye), TikTok (fil
 ## Kurulum & Kaynak Koddan Çalıştırma
 
 ```bash
-git clone https://github.com/KULLANICI_ADIN/yuksel-cinar-downloader.git
-cd yuksel-cinar-downloader
+git clone https://github.com/KULLANICI_ADIN/ExDownloader.git
+cd ExDownloader
 pip install -r requirements.txt
 python app.py
 ```
@@ -55,7 +55,7 @@ python make_icon.py
 python build.py
 ```
 
-Çıktı: `dist/Yüksel Çınar.exe` (FFmpeg gömülü, kurulumsuz).
+Çıktı: `dist/ExDownloader.exe` (FFmpeg gömülü, kurulumsuz).
 
 ---
 

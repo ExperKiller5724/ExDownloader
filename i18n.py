@@ -1,4 +1,4 @@
-"""Turkish / English localization strings and theme palettes for Yüksel Çınar."""
+"""Turkish / English localization strings and theme palettes for ExDownloader."""
 
 from __future__ import annotations
 
